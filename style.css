@@ -1,0 +1,228 @@
+
+html {
+    background-color: #daadfe;;
+    font-family: inter;
+    text-shadow: 10px 10px 12px rgba(225, 225, 225, );
+}
+header {
+    background-repeat: no-repeat;
+    background-size: cover;
+ 
+}
+.menu {
+    display: flex;
+    flex-direction: row;
+}
+.item {
+    margin-left: 120px;
+    border: 20px solid black;
+    color: white;
+    background-color: black;
+    font-family: 'Courier New', Courier, monospace;
+    text-shadow: 10cm;
+    border-radius: 30%;
+
+}
+.item p1:hover {
+    font-weight: bold;
+    color: purple;
+
+}
+
+
+.logo {
+    display: flex;
+    margin-left: 40%;
+}
+.poza1 h1{
+
+    left: 0;
+}
+.product1 {
+    border: 3px solid purple;
+}
+
+.first-collection{
+    background-color: antiquewhite;
+    border: 3px solid #800080;
+    padding: 5px;
+    margin-bottom: 10px;
+    min-height: 90px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkG37cTKqREnlE5L77Q0mZXmKBc0OjmoHHow&s);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.product1 img:hover {
+    color: purple   ;
+}
+
+.product1 {
+
+    border: 3px solid purple;
+    background-color: #e7e9ed;
+    width: 20%;
+    margin-right: 5%;
+}
+  
+.product2 {
+
+    border: 3px solid purple;
+    background-color: #f1efee;    
+    width: 20%;
+    margin-right: 5%;
+
+}
+.product3 {
+
+    border: 3px solid purple;
+    background-color: #f1efee;
+     width: 20%;
+     margin-right: 5%;
+}
+.product4 {
+    border: 3px solid purple;
+    background-color: #f1efee;
+    width: 20%;
+}
+
+
+a {
+  background-color: lightgray;
+  border: 3px solid gray;
+  width: 5%;
+  
+}
+
+.secondcollection{
+ background-color: antiquewhite;
+    border: 3px solid #800080;
+    padding: 5px;
+    margin-bottom: 10px;
+    min-height: 90px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkG37cTKqREnlE5L77Q0mZXmKBc0OjmoHHow&s);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.product5 {
+    border: 3px solid purple;
+    background-color: #e7e9ed;
+    width: 20%;
+    margin-right: 5%;
+}
+  
+.product6 {
+    border: 3px solid purple;
+    background-color: #e7e9ed;
+    width: 20%;
+    margin-right: 5%;
+}
+.product7 {
+    border: 3px solid purple;
+    background-color: #e7e9ed;
+    width: 20%;
+    margin-right: 5%;
+}
+.product8 {
+    border: 3px solid purple;
+    background-color: #e7e9ed;
+    width: 20%;
+
+}
+
+
+footer {
+    font-size: 10px;
+}
+
+.site-footer {
+  border: 3px solid purple;
+  color: black;
+  padding: 30px 15px;
+  text-align: center;
+}
+
+.footer-content h4 {
+  margin: 15px 0 10px;
+  font-size: 18px;
+  letter-spacing: 1px;
+}
+
+.site-footer span {
+  font-weight: bold;
+  color: black;
+  font-size: large;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 10px;
+}
+
+.social-links a {
+  color: black;
+  text-decoration: none;
+  font-size: 15px;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.social-links a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background: #f5c16c;
+  left: 0;
+}
+
+.social-links a:hover {
+  color: purple;
+}
+
+.copyright {
+  font-size: 14px;
+  opacity: 0.85;
+}
+
+form {
+  border: 4px solid #f1f1f1;
+}
+
+.container {
+  padding: 20px;
+  background-color: #f1f1f1;
+}
+
+input[type=text], input[type=submit] {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+input[type=checkbox] {
+  margin-top: 16px;
+}
+
+
+input[type=submit] {
+  background-color: purple;
+  color: white;
+  border: none;
+}
+
+input[type=submit]:hover {
+  opacity: 0.8;
+}
